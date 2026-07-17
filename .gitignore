@@ -5,3 +5,6 @@
 !terraform.tfvars.example
 .terraform.lock.hcl
 *.tfplan
+node_modules/ 
+venv/ 
+.venv/ 
